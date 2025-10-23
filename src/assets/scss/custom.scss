@@ -1,0 +1,113 @@
+.noti-icon .badge {
+  left: 23px;
+}
+
+.mt-2 {
+  margin-top: 20px !important;
+}
+
+.dataTables_filter,
+.dataTables_paginate {
+  float: right;
+}
+
+.rdw-editor-main {
+  border: 1px solid #eeeef5;
+  height: 239px;
+}
+
+.dz-message {
+  text-align: center;
+  padding: 100px;
+}
+
+.fcYNFc {
+  background-color: #ffffff !important;
+}
+
+.task-box {
+  border: 1px solid #e1e1e6;
+}
+
+.react-datepicker-wrapper {
+  width: 100% !important;
+}
+
+.ReactModal__Overlay {
+  z-index: 1001 !important;
+}
+
+.fc-event .fc-content {
+  padding: 5px;
+  color: #fff;
+}
+
+.chat-conversation .right .conversation-list {
+  margin-right: 15px;
+}
+
+.external-event {
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.rangeslider-horizontal .rangeslider__fill {
+  background-color: #7cb342 !important;
+}
+
+/* Dropdown Position end to middle */
+.dropdownPosition {
+  position: absolute;
+  left: -250px;
+}
+
+.contactdropdownPosition {
+  position: absolute;
+  left: -8px;
+  margin-top: 5px;
+}
+
+/* Deals Dashboard Key Dates Table */
+
+.key-dates-table td {
+  vertical-align: middle;
+  height: 42px !important;
+  /* fixed height for smooth layout */
+  padding: 6px 8px !important;
+}
+
+.key-dates-table .flatpickr-input {
+  border: 1px solid #ddd !important;
+  border-radius: 6px !important;
+  padding: 4px 8px !important;
+  font-size: 14px !important;
+  height: 32px !important;
+  line-height: 1.4 !important;
+  background-color: #fff !important;
+  box-sizing: border-box !important;
+}
+
+/* This is the visible input (altInput=true) */
+.key-dates-table .flatpickr-alt-input {
+  border: 1px solid #ddd !important;
+  border-radius: 6px !important;
+  padding: 4px 8px !important;
+  font-size: 14px !important;
+  height: 32px !important;
+  line-height: 1.4 !important;
+  background-color: #fff !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+}
+
+/* Prevent any layout shift when toggling edit mode */
+.key-dates-table tr {
+  transition: none !important;
+}
+
+.key-dates-table span.text-black {
+  display: inline-block;
+  height: 32px;
+  line-height: 32px;
+}

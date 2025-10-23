@@ -1,0 +1,33 @@
+.custom-tab-nav {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.custom-tab-nav .nav-item {
+    flex: none;
+    text-align: left;
+}
+
+.custom-tab {
+    color: #6c757d;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease-in-out;
+    padding: 8px 20px;
+    min-width: 160px;
+    text-align: center;
+}
+
+.custom-tab:hover {
+    color: #007bff;
+    background-color: #e9ecef;
+}
+
+.custom-tab.active {
+    color: #fff;
+    background-color: #007bff;
+    font-weight: 500;
+}

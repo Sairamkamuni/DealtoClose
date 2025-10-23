@@ -1,0 +1,66 @@
+.contact-container {
+    background-color: #f0f6ff;
+    min-height: 100vh;
+}
+
+.card h5 {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.card-body p {
+    margin: 0.3rem 0;
+}
+
+.card-body hr {
+    margin: 1rem 0;
+}
+
+.text-muted {
+    font-size: 0.875rem;
+    color: #6c757d !important;
+}
+
+textarea.form-control {
+    min-height: 100px;
+}
+
+.list-group-item {
+    background-color: #fdfcff;
+    border: 1px solid #e4e4f0;
+    border-radius: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* For Add Contact and Add Email Input In LeftSideBar */
+.btn-add-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background-color: #f5f7fa;
+    border: 1px solid #d1d8e6;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #2c3e50;
+}
+
+.btn-add-sm i {
+    font-size: 14px;
+}
+
+.btn-add-sm:hover {
+    background-color: #e8eef7;
+}
+
+.form-control {
+    min-width: 190px;
+}
+
+.btn-success.btn-sm {
+    padding: 4px 10px;
+    font-size: 14px;
+}
+
+/* Additional Information */

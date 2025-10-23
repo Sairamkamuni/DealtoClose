@@ -1,0 +1,18 @@
+.custom-select {
+    text-align: center;
+    /* center text */
+    height: 36px;
+    width: 150px;
+}
+
+/* Change hover background color */
+.custom-select option:hover {
+    background-color: #243e79;
+    color: white;
+}
+
+/* Add a check mark before selected option */
+.custom-select option:checked::before {
+    content: '✔ ';
+    color: #243e79;
+}
