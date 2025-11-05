@@ -248,6 +248,8 @@ export const RelationshipTypeOption = [
     { label: "Cousin", value: "Cousin" },
     { label: "Uncle", value: "Uncle" },
     { label: "Aunty", value: "Aunty" },
+    { label: "Freind", value: "Freind" },
+    { label: "Grand-Parent", value: "Grand Parent" },
 ]
 
 export const FilterOptions = [
