@@ -112,13 +112,9 @@ const DocumentTab = () => {
                                             <thead className="table-light">
                                                 <tr>
                                                     <th style={{ width: "50px", cursor: "pointer" }}>
-                                                        <Input
-                                                            type="checkbox"
-                                                            checked={allDocsChecked}
-                                                            onClick={(e) => e.stopPropagation()}
-                                                            onChange={() => handleFolderCheckbox(index, folder.documents)}
-                                                            className="me-3 mb-2"
-                                                        />
+                                                        <Input type="checkbox" checked={allDocsChecked}
+                                                            onClick={(e) => e.stopPropagation()} onChange={() => handleFolderCheckbox(index, folder.documents)}
+                                                            className="me-3 mb-2" />
                                                     </th>
                                                     <th>File Name</th>
                                                     <th>Added By</th>

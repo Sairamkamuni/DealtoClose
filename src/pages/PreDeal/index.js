@@ -41,9 +41,6 @@ const PreDeals = () => {
         status: ["Active", "Closed", "Pending"],
     };
 
-
-
-
     return (
         <div className="page-content">
             <MetaTags>
@@ -69,6 +66,7 @@ const PreDeals = () => {
                         <MenuTabs menus={predealStatusFilters} activeTab={predealStatusFilters[activeFilterTab].id} setActiveTab={setActiveFilterTab} />
                     </Col>
                 </Row>
+
                 <Row>
                     <Col>
                         <DealsTableTabs activeTab={predealStatusFilters[activeFilterTab].id} allRows={All} buyerRows={Buyer} sellerRows={Seller} callback={{ edit: handleEdit }} />

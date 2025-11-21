@@ -33,7 +33,7 @@ const Header = () => {
 
             <Row>
                 <Col>
-                    <ProgressSlider />
+                    <ProgressSlider animated bar color="success" value="30" />
                 </Col>
             </Row>
         </>

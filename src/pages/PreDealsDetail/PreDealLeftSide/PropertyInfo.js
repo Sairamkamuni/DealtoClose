@@ -10,14 +10,6 @@ const PropertyInfo = ({ isOpen, toggle }) => (
         <p><span className="fw-semibold me-1">MLS: </span> RX-1234568</p>
         <p><span className="fw-semibold me-1">Subdivision: </span> Silver Lakes</p>
         <p><span className="fw-semibold me-1">HOA Fee: </span> $1,500.00</p>
-        {/* <Row>
-            <Col xs="auto">
-                <p className="fw-semibold">County: </p>
-            </Col>
-            <Col >
-                <p style={{ marginLeft: "-15px" }}>Palm Beach </p>
-            </Col>
-        </Row> */}
     </AccordionSection>
 );
 

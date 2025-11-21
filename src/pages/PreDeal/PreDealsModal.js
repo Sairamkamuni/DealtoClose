@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Modal, Row, Col, TabContent } from "reactstrap";
 import { preDealTabs } from "constants/config";
+
 import Sidebar from "./Sidebar";
 import PreDealType from "./sections/PreDealType";
 import PropertyDetail from "./sections/PropertyDetail";

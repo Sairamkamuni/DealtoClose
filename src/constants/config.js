@@ -27,7 +27,7 @@ export const predealStatusFilters = [
 export const propertyStatus = [
     { value: "Active", label: "Active" },
     { value: "Under Contract", label: "Under Contract" },
-]
+];
 
 export const financeTypes = [
     { value: "Cash", label: "Cash" },

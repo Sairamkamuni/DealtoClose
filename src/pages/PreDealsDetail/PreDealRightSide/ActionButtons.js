@@ -4,7 +4,6 @@ import { FileSignatureButton, DownloadButton, PrintButton, CopyButton, MovetButt
 
 
 const ActionButtons = () => {
-    const [modalOpen, setModalOpen] = useState(false);
 
     return (
         <Row>

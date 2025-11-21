@@ -3,7 +3,7 @@ import { Row, Col, Nav, NavItem, NavLink, TabContent, TabPane } from "reactstrap
 import classnames from "classnames";
 import Searchbar from "pages/unils/search_bar";
 import { dealsEmailTabs } from "constants/config";
-import { EmailButton, DownButton, PrintButton } from "pages/unils/allButton";
+import { EmailButton, PrintButton } from "pages/unils/allButton";
 import MailsList from "pages/Inbox/email-list"
 import ComposeEmail from "pages/Inbox/composeEmail";
 import { AdvancedSearchDropdown } from "pages/unils/filterDropdown";

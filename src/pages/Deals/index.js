@@ -41,8 +41,8 @@ const Deals = () => {
                     {/* Dropdown & Button */}
                     <Col md={8} className="d-flex gap-1 mb-2 justify-content-end">
                         <Searchbar />
-                        <FilterDropdown dropdownFilterOptions={FilterOptions} selectedOption={selectedOption} setSelectedOption={setSelectedOption} width="200px" />
-                        <FaPlusButton width="200px" label="Add Deal" outline={false} color="primary" onClick={togScroll} />
+                        <FilterDropdown dropdownFilterOptions={FilterOptions} selectedOption={selectedOption} setSelectedOption={setSelectedOption} width="140px" />
+                        <FaPlusButton width="140px" label="Add Deal" outline={false} color="primary" onClick={togScroll} />
                     </Col>
                 </Row>
 

@@ -158,7 +158,8 @@ const CustomTemplate = () => {
                                                                         docu.folderName.map((file, i) => (
                                                                             <tr key={`${idx}-${i}`}>
                                                                                 <td>
-                                                                                    <div className="fw-bold text-purple" style={{ color: "#243d78", cursor: "pointer" }}>
+                                                                                    <div className="fw-bold text-purple"
+                                                                                        style={{ color: "#243d78", cursor: "pointer" }}>
                                                                                         {file.documentName}
                                                                                     </div>
                                                                                     <small className="text-muted">

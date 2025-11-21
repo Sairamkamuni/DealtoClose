@@ -19,6 +19,22 @@ export const folders = [
     },
 ];
 
+export const All = [
+    { id: 1, property_address: "1111 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 2, property_address: "2222 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Seller", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 3, property_address: "3333 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+];
+export const Buyer = [
+    { id: 1, property_address: "4444 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 2, property_address: "5555 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Buyer", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 3, property_address: "6666 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+];
+export const Seller = [
+    { id: 1, property_address: "7777 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Seller", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 2, property_address: "8888 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Seller", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+    { id: 3, property_address: "9999 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Seller", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
+];
+
 export const contacts = [
     {
         contactTitle: "Buyer's Agent",
@@ -69,21 +85,7 @@ export const omplianceTabsData = [
 ];
 
 // Deals Table Dummy Data
-export const All = [
-    { id: 1, property_address: "1111 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 2, property_address: "2222 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Seller", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 3, property_address: "3333 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-];
-export const Buyer = [
-    { id: 1, property_address: "4444 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 2, property_address: "5555 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Buyer", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 3, property_address: "6666 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Buyer", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-];
-export const Seller = [
-    { id: 1, property_address: "7777 SW 76th Ave, Miami, FL 33155, USA", client_name: "Sai Ram Kamuni", type: "Seller", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 2, property_address: "8888 SW 76th Ave, Miami, FL 33155, USA", client_name: "Raj Kamuni", type: "Seller", sub_type: "Listing", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-    { id: 3, property_address: "9999 SW 76th Ave, Miami, FL 33155, USA", client_name: "Aadhya Kamuni", type: "Seller", sub_type: "Offer", source: "Zillow", tags: "Hot Lead", creation_date: "Jun 25th, 2026", created_by: "Raj Kamuni" },
-];
+
 
 export const Agents = ["Agent 01", "Agent 02", "Agent 03", "Agent 04", "Agent 05", "Agent 06"];
 
